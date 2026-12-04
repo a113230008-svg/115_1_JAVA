@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/115_11_27.iml" filepath="$PROJECT_DIR$/.idea/115_11_27.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AI_Check_Inheritance/AI_Check_Inheritance.iml" filepath="$PROJECT_DIR$/AI_Check_Inheritance/AI_Check_Inheritance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AI_Check_Override/AI_Check_Override.iml" filepath="$PROJECT_DIR$/AI_Check_Override/AI_Check_Override.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DrillMissionCheck/DrillMissionCheck.iml" filepath="$PROJECT_DIR$/DrillMissionCheck/DrillMissionCheck.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HeavyRoverCheck/HeavyRoverCheck.iml" filepath="$PROJECT_DIR$/HeavyRoverCheck/HeavyRoverCheck.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HomeWork/HomeWork.iml" filepath="$PROJECT_DIR$/HomeWork/HomeWork.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OverrideExample/OverrideExample.iml" filepath="$PROJECT_DIR$/OverrideExample/OverrideExample.iml" />
+    </modules>
+  </component>
+</project>
