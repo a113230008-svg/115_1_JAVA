@@ -18,4 +18,4 @@
 三至五句補強Prompt：無；本週為課堂跟著老師實作完成，未另行使用 AI 提問。
 
 若另用真實AI，新增一列，記工具及日期，分開說明哪些建議採納、哪些由本人修改。AI宣稱通過不算人工驗證。
-<img width="1791" height="668" alt="image" src="https://github.com/user-attachments/assets/dd52ffa7-6297-4167-b64d-179eb6d45975" />
+
