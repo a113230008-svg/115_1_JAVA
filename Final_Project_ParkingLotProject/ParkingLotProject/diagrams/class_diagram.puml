@@ -1,0 +1,58 @@
+@startuml
+!pragma layout smetana
+skinparam classAttributeIconSize 0
+skinparam defaultFontName "Microsoft JhengHei"
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classBorderColor #555555
+skinparam backgroundColor #FFFFFF
+skinparam noteBackgroundColor #FFFBEA
+skinparam noteBorderColor #B39B4D
+hide circle
+hide empty members
+
+title 校園停車場管理系統 類別圖（v1.1）
+
+abstract class Vehicle {
+  - plate : String
+  - parkingHours : int
+  - parked : boolean
+  + isParked() : boolean
+  + markParked() : void
+  + markLeft() : void
+  + {abstract} getTypeName() : String
+  + {abstract} getBaseFee() : int
+  + {abstract} getHourlyFee() : int
+  + calculateFee() : int
+}
+class Car
+class Motorcycle
+class ElectricCar
+class ParkingLot {
+  - parkedVehicles : ArrayList<Vehicle>
+  - capacity : int
+  + enter(v : Vehicle) : ParkingResult
+  + leave(plate : String) : ParkingResult
+  + parkedLines() : ArrayList<String>
+  + parkedLines(plate : String) : ArrayList<String>
+  + printParkedVehicles() : void
+  + printParkedVehicles(plate : String) : void
+}
+class ParkingResult {
+  - success : boolean
+  - message : String
+  - fee : int
+}
+
+Vehicle <|-- Car
+Vehicle <|-- Motorcycle
+Vehicle <|-- ElectricCar
+ParkingLot o--> "0..5" Vehicle : parkedVehicles
+ParkingLot ..> ParkingResult : 回傳
+
+note bottom of ParkingLot
+  使用 ArrayList<Vehicle> 管理不同車種。
+  新增車種只需新增 Vehicle 子類別。
+  parkedLines 與 printParkedVehicles 各有過載版本。
+end note
+@enduml
